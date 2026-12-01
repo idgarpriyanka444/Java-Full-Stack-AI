@@ -1,0 +1,2536 @@
+JAVA FULL-STACK + AI
+COMPLETE 8-MONTH JOB PREPARATION ROADMAP
+
+Personalized Profile
+
+Current Programming Level: Java Basics
+DSA Level: Beginner
+Daily Study Commitment: 1–2 Hours
+Preparation Duration: 8 Months
+Target Salary: 6–8 LPA
+Target Roles:
+Java Developer
+Backend Developer
+Full-Stack Developer
+Associate Software Engineer
+AI Application Developer
+OVERALL LEARNING STRATEGY
+
+The preparation is divided into eight months.
+
+Month	Main Focus
+Month 1	Core Java + OOP + Programming Fundamentals
+Month 2	DSA + Problem Solving
+Month 3	Advanced Java + SQL + Database
+Month 4	Spring Boot + REST APIs + Backend Development
+Month 5	Full-Stack Development + Frontend
+Month 6	Advanced Backend + Security + Major Project
+Month 7	AI Integration + AI-Powered Project
+Month 8	Interview Preparation + Resume + Job Applications
+
+Important: DSA and Spring Boot must be learned before moving deeply into advanced AI development. Strong programming and backend fundamentals come first.
+
+PART 1: MONTH 1 – CORE JAVA AND PROGRAMMING FUNDAMENTALS
+Week 1: Java Fundamentals
+Day 1: Introduction to Java
+What is Java?
+History of Java
+Features of Java
+Platform independence
+WORA (Write Once, Run Anywhere)
+Java applications and use cases
+Java vs C vs C++
+Java vs Python
+Java editions: Java SE, Jakarta EE
+JDK, JRE and JVM
+Java compilation and execution process
+Bytecode
+Java architecture
+Day 2: Java Development Environment
+Installing JDK
+Setting JAVA_HOME
+Configuring PATH
+Installing IntelliJ IDEA / Eclipse / VS Code
+Creating a Java project
+Understanding project structure
+Writing the first Java program
+main() method
+System.out.println()
+Compilation and execution
+Understanding compiler errors and runtime errors
+Day 3: Variables and Data Types
+Variables
+Variable declaration and initialization
+Primitive data types
+byte, short, int, long
+float and double
+char and boolean
+Non-primitive data types
+Type conversion
+Type casting
+Implicit casting
+Explicit casting
+Local variables
+Instance variables
+Static variables
+Constants
+final keyword
+Day 4: Operators
+Arithmetic operators
+Relational operators
+Logical operators
+Assignment operators
+Unary operators
+Increment and decrement
+Bitwise operators
+Shift operators
+Ternary operator
+Operator precedence
+Operator associativity
+Day 5: Conditional Statements
+if statement
+if-else
+else-if ladder
+Nested if
+switch statement
+Switch expressions
+Break and default
+Conditional problem solving
+
+Practice:
+
+Even or odd
+Positive or negative
+Largest of three numbers
+Leap year
+Grade calculator
+Simple calculator
+Day 6: Loops
+for loop
+while loop
+do-while loop
+Nested loops
+break
+continue
+Infinite loops
+Loop control
+Pattern printing
+
+Practice:
+
+Multiplication table
+Factorial
+Sum of digits
+Reverse a number
+Palindrome number
+Armstrong number
+Prime number
+Fibonacci series
+Day 7: Revision and Assessment
+Revise all Java fundamentals
+Solve 15–20 basic programs
+Explain JVM, JDK and JRE
+Write programs without looking at notes
+Identify and correct errors
+Week 2: Methods, Arrays and Strings
+Day 8: Methods
+What is a method?
+Method declaration
+Method definition
+Method calling
+Parameters and arguments
+Return types
+void methods
+Static methods
+Instance methods
+Method overloading
+Pass by value in Java
+Variable scope
+Day 9: Arrays
+Introduction to arrays
+Array declaration
+Array initialization
+Array traversal
+Array indexing
+Updating elements
+Finding array length
+One-dimensional arrays
+Two-dimensional arrays
+Multidimensional arrays
+Jagged arrays
+Enhanced for loop
+Arrays utility class
+Sorting arrays
+Searching arrays
+
+Practice:
+
+Find maximum and minimum
+Find second-largest element
+Reverse an array
+Find duplicate elements
+Remove duplicates
+Find missing number
+Merge two arrays
+Rotate an array
+Day 10: Strings
+String introduction
+String creation
+String literals
+String objects
+String immutability
+String pool
+== vs equals()
+equalsIgnoreCase()
+length()
+charAt()
+substring()
+indexOf()
+lastIndexOf()
+contains()
+startsWith()
+endsWith()
+replace()
+trim()
+split()
+toLowerCase()
+toUpperCase()
+String concatenation
+Day 11: StringBuilder and StringBuffer
+StringBuilder
+StringBuffer
+String immutability vs mutability
+append()
+insert()
+delete()
+reverse()
+replace()
+Performance differences
+Thread safety
+Day 12: Recursion Basics
+What is recursion?
+Recursive methods
+Base condition
+Recursive calls
+Call stack
+Stack overflow
+Direct recursion
+Indirect recursion
+Recursion vs iteration
+
+Practice:
+
+Factorial using recursion
+Fibonacci using recursion
+Sum of natural numbers
+Reverse a string
+Palindrome using recursion
+Power calculation
+Day 13: Java Coding Practice
+Number-based problems
+String-based problems
+Array-based problems
+Method-based problems
+Pattern problems
+Day 14: Weekly Assessment
+Solve 20 programming questions
+Revise arrays and strings
+Explain method overloading
+Explain String immutability
+Explain recursion with examples
+Week 3: Object-Oriented Programming (OOP)
+Day 15: Classes and Objects
+Introduction to OOP
+Class
+Object
+Properties and behaviors
+Fields and methods
+Object creation
+Reference variables
+Constructors
+Default constructor
+Parameterized constructor
+Constructor overloading
+this keyword
+Day 16: Encapsulation
+What is encapsulation?
+Data hiding
+private variables
+public methods
+Getters and setters
+Access control
+Benefits of encapsulation
+Real-world examples
+Day 17: Inheritance
+What is inheritance?
+extends keyword
+Parent and child classes
+Single inheritance
+Multilevel inheritance
+Hierarchical inheritance
+Multiple inheritance limitations
+super keyword
+Constructor chaining
+Method overriding
+Day 18: Polymorphism
+What is polymorphism?
+Compile-time polymorphism
+Method overloading
+Runtime polymorphism
+Method overriding
+Dynamic method dispatch
+Upcasting
+Downcasting
+instanceof operator
+Day 19: Abstraction
+What is abstraction?
+Abstract classes
+Abstract methods
+Interfaces
+Implementing interfaces
+Multiple interface implementation
+Default methods
+Static interface methods
+Functional interfaces
+Abstract class vs interface
+Day 20: Additional OOP Concepts
+this keyword
+super keyword
+static keyword
+final keyword
+Access modifiers
+public
+private
+protected
+default
+Association
+Aggregation
+Composition
+Coupling
+Cohesion
+Day 21: OOP Assessment
+
+Build:
+
+Student Management System
+Employee Management System
+Bank Account Management System
+
+Use all four pillars of OOP.
+
+Week 4: Important Core Java Concepts
+Day 22: Exception Handling
+Errors vs exceptions
+Exception hierarchy
+Checked exceptions
+Unchecked exceptions
+try block
+catch block
+Multiple catch blocks
+finally block
+throw keyword
+throws keyword
+Custom exceptions
+Exception propagation
+Best practices
+Day 23: Collections Framework – Part 1
+Collections introduction
+Collection interface
+List interface
+ArrayList
+LinkedList
+Vector
+Stack
+List operations
+Iteration
+Iterator
+ListIterator
+Comparable
+Comparator
+Day 24: Collections Framework – Part 2
+Set interface
+HashSet
+LinkedHashSet
+TreeSet
+Map interface
+HashMap
+LinkedHashMap
+TreeMap
+Hashtable
+HashMap internal working
+Hashing
+Hash collisions
+equals() and hashCode()
+Day 25: Generics and Wrapper Classes
+Primitive vs wrapper classes
+Autoboxing
+Unboxing
+Integer
+Double
+Character
+Boolean
+Generics
+Generic classes
+Generic methods
+Bounded types
+Wildcards
+Day 26: Java 8 Features
+Lambda expressions
+Functional interfaces
+Predicate
+Function
+Consumer
+Supplier
+Method references
+Stream API
+filter()
+map()
+sorted()
+distinct()
+collect()
+reduce()
+forEach()
+Optional
+Default methods
+Day 27: Additional Java Fundamentals
+Enum
+Inner classes
+Anonymous inner classes
+Nested classes
+Date and Time API
+LocalDate
+LocalTime
+LocalDateTime
+File handling basics
+Serialization basics
+Day 28: Core Java Final Assessment
+Revise complete Core Java
+Solve 30 coding problems
+Practice 50 Core Java interview questions
+Explain OOP concepts
+Explain Collections
+Explain Java 8 features
+Complete a small Java console project
+
+Month 1 Deliverable: Build a complete console-based Employee Management System using OOP, Collections, Exception Handling and Java 8 features.
+
+PART 2: MONTH 2 – DATA STRUCTURES AND ALGORITHMS (DSA)
+
+Goal: Become comfortable solving easy and medium-level coding problems.
+
+Week 1: DSA Foundations
+Day 1: Introduction to DSA
+What is DSA?
+Importance of DSA
+Data structures
+Algorithms
+Time complexity
+Space complexity
+Best-case complexity
+Average-case complexity
+Worst-case complexity
+Big O notation
+Big Omega
+Big Theta
+Day 2: Complexity Analysis
+O(1)
+O(log n)
+O(n)
+O(n log n)
+O(n²)
+O(2ⁿ)
+O(n!)
+Time complexity of loops
+Nested loop complexity
+Recursive complexity
+Space complexity analysis
+Day 3: Array Problems – Level 1
+Traversal
+Insertion
+Deletion
+Searching
+Maximum element
+Minimum element
+Second-largest element
+Reverse array
+Check sorted array
+Day 4: Array Problems – Level 2
+Remove duplicates
+Move zeroes
+Left rotation
+Right rotation
+Missing number
+Duplicate number
+Frequency counting
+Merge sorted arrays
+Day 5: Two-Pointer Technique
+Two-pointer introduction
+Opposite-direction pointers
+Same-direction pointers
+Pair sum
+Reverse array
+Remove duplicates
+Container with most water
+Sorted array problems
+Day 6: Sliding Window
+Sliding window introduction
+Fixed-size window
+Variable-size window
+Maximum sum subarray
+Average of subarrays
+Longest substring without repeating characters
+Minimum-size subarray sum
+Day 7: Weekly Revision
+Solve 15 array questions
+Solve 5 two-pointer problems
+Solve 5 sliding-window problems
+Week 2: Searching, Sorting and Strings
+Day 8: Searching Algorithms
+Linear search
+Binary search
+Binary search conditions
+Iterative binary search
+Recursive binary search
+First occurrence
+Last occurrence
+Search insert position
+Search in rotated sorted array
+Day 9: Sorting Algorithms – Part 1
+Bubble sort
+Selection sort
+Insertion sort
+Time complexity
+Space complexity
+Stable vs unstable sorting
+In-place sorting
+Day 10: Sorting Algorithms – Part 2
+Merge sort
+Quick sort
+Partitioning
+Recursion in sorting
+Comparison of sorting algorithms
+Arrays.sort()
+Collections.sort()
+Day 11: String DSA
+Character frequency
+Anagram checking
+Palindrome checking
+Reverse words
+First non-repeating character
+Duplicate characters
+Longest common prefix
+String compression
+Valid parentheses
+Day 12: Hashing
+Hashing concepts
+HashMap in DSA
+HashSet in DSA
+Frequency maps
+Two Sum
+Subarray sum
+Duplicate detection
+Longest consecutive sequence
+Day 13: Prefix Sum
+Prefix sum concept
+Range sum queries
+Subarray sum
+Prefix sum with HashMap
+Difference arrays basics
+Day 14: Weekly Assessment
+Solve 20 mixed problems
+Revise searching and sorting
+Analyze time complexity
+Week 3: Linked Lists, Stack and Queue
+Day 15: Linked List Fundamentals
+Linked list introduction
+Node structure
+Head and tail
+Singly linked list
+Traversal
+Insertion
+Deletion
+Searching
+Array vs linked list
+Day 16: Linked List Advanced
+Doubly linked list
+Circular linked list
+Reverse linked list
+Find middle node
+Detect cycle
+Remove cycle
+Merge two sorted linked lists
+Remove nth node from end
+Day 17: Stack
+Stack introduction
+LIFO
+Push
+Pop
+Peek
+Stack implementation using arrays
+Stack implementation using linked lists
+Java Stack and Deque
+Day 18: Stack Problems
+Balanced parentheses
+Valid brackets
+Next greater element
+Previous smaller element
+Min stack
+Infix expression
+Postfix expression
+Expression evaluation
+Day 19: Queue
+Queue introduction
+FIFO
+Enqueue
+Dequeue
+Front and rear
+Queue using arrays
+Queue using linked lists
+Circular queue
+Deque
+PriorityQueue
+Day 20: Queue Problems
+Implement queue using stack
+Implement stack using queue
+First non-repeating character in stream
+Sliding window maximum
+Generate binary numbers
+Day 21: Weekly Assessment
+10 linked list problems
+5 stack problems
+5 queue problems
+Week 4: Trees, Recursion and Basic Dynamic Programming
+Day 22: Binary Trees
+Tree terminology
+Root
+Parent
+Child
+Leaf node
+Height and depth
+Binary tree
+Full binary tree
+Complete binary tree
+Perfect binary tree
+Day 23: Tree Traversals
+Preorder
+Inorder
+Postorder
+Level-order traversal
+Recursive traversal
+Iterative traversal
+Tree height
+Count nodes
+Count leaf nodes
+Day 24: Binary Search Trees
+BST introduction
+Insertion
+Searching
+Deletion
+Minimum value
+Maximum value
+Validate BST
+Lowest common ancestor
+Day 25: Recursion and Backtracking
+Recursion revision
+Recursion tree
+Backtracking introduction
+Subsets
+Subsequences
+Permutations
+Combination problems
+N-Queens concept
+Maze problem
+Day 26: Dynamic Programming Fundamentals
+What is DP?
+Overlapping subproblems
+Optimal substructure
+Memoization
+Tabulation
+Fibonacci DP
+Climbing stairs
+House robber
+Minimum cost climbing stairs
+Day 27: Greedy Algorithms and Basic Graphs
+Greedy approach
+Activity selection
+Jump game
+Graph terminology
+Vertices and edges
+Directed and undirected graphs
+Adjacency matrix
+Adjacency list
+BFS
+DFS
+Day 28: DSA Assessment
+Solve 25 mixed problems
+Revise all major data structures
+Explain time and space complexity
+Solve at least 2 problems without hints
+
+Month 2 Deliverable:
+
+100–120 DSA problems
+Comfortable with arrays, strings, hashing, linked lists, stacks, queues and trees
+Understand basic graphs and dynamic programming
+Maintain a personal DSA revision notebook
+PART 3: MONTH 3 – ADVANCED JAVA, SQL AND DATABASE MANAGEMENT
+Week 1: Advanced Java
+Day 1: Multithreading Fundamentals
+Process vs thread
+Multitasking
+Multithreading
+Thread lifecycle
+Creating threads
+Extending Thread class
+Implementing Runnable
+start() vs run()
+Day 2: Multithreading Advanced
+Thread priorities
+sleep()
+join()
+synchronized keyword
+Race conditions
+Deadlocks
+Thread communication
+wait()
+notify()
+notifyAll()
+Day 3: Executor Framework
+Executor
+ExecutorService
+Thread pools
+Callable
+Future
+CompletableFuture basics
+Shutdown and termination
+Day 4: File Handling and I/O
+File class
+FileInputStream
+FileOutputStream
+FileReader
+FileWriter
+BufferedReader
+BufferedWriter
+InputStream
+OutputStream
+NIO basics
+Path and Files
+Day 5: JDBC Fundamentals
+What is JDBC?
+JDBC architecture
+JDBC drivers
+Database connectivity
+DriverManager
+Connection
+Statement
+PreparedStatement
+ResultSet
+CRUD operations
+Day 6: JDBC Advanced
+SQL injection prevention
+Transactions
+Commit
+Rollback
+Batch processing
+Connection management
+DAO pattern
+Day 7: Advanced Java Revision
+Multithreading
+JDBC
+File handling
+Collections revision
+Practice programs
+Week 2: SQL Fundamentals
+Day 8: Introduction to Databases
+What is a database?
+DBMS vs RDBMS
+Relational databases
+Tables
+Rows and columns
+Primary key
+Foreign key
+Candidate key
+Composite key
+Unique key
+Constraints
+Day 9: SQL Basics
+SQL introduction
+DDL
+DML
+DQL
+DCL
+TCL
+CREATE
+ALTER
+DROP
+TRUNCATE
+INSERT
+UPDATE
+DELETE
+SELECT
+Day 10: SQL Filtering and Sorting
+WHERE
+AND
+OR
+NOT
+IN
+BETWEEN
+LIKE
+IS NULL
+ORDER BY
+DISTINCT
+LIMIT
+OFFSET
+Day 11: SQL Aggregate Functions
+COUNT()
+SUM()
+AVG()
+MIN()
+MAX()
+GROUP BY
+HAVING
+Aggregate queries
+Day 12: SQL Joins
+INNER JOIN
+LEFT JOIN
+RIGHT JOIN
+FULL OUTER JOIN
+CROSS JOIN
+SELF JOIN
+Joining multiple tables
+Join conditions
+Day 13: Subqueries
+Single-row subqueries
+Multiple-row subqueries
+Nested subqueries
+Correlated subqueries
+EXISTS
+NOT EXISTS
+IN
+ANY
+ALL
+Day 14: SQL Practice
+Employee database
+Student database
+Department database
+25 SQL queries
+Join-based problems
+Week 3: Advanced SQL and Database Design
+Day 15: Database Normalization
+Functional dependency
+1NF
+2NF
+3NF
+BCNF
+Data redundancy
+Data anomalies
+Day 16: Indexes
+What is indexing?
+Clustered index
+Non-clustered index
+Unique index
+Composite index
+Index performance
+Index trade-offs
+Day 17: Transactions
+ACID properties
+Atomicity
+Consistency
+Isolation
+Durability
+Transaction management
+Commit
+Rollback
+Day 18: Advanced SQL
+Views
+Stored procedures
+Functions
+Triggers
+CTE
+Recursive CTE basics
+Window functions
+ROW_NUMBER()
+RANK()
+DENSE_RANK()
+LEAD()
+LAG()
+Day 19: Database Performance
+Query optimization
+EXPLAIN
+Index selection
+Query execution plans
+N+1 query problem
+Pagination
+Connection pooling
+Day 20: Database Design
+ER diagrams
+One-to-one relationships
+One-to-many relationships
+Many-to-many relationships
+Foreign key relationships
+Schema design
+Day 21: SQL Assessment
+40 SQL problems
+10 join problems
+10 subquery problems
+10 aggregate problems
+10 advanced queries
+Week 4: Tools and Development Practices
+Day 22: Git Fundamentals
+What is Git?
+Git vs GitHub
+Repository
+git init
+git clone
+git status
+git add
+git commit
+git push
+git pull
+Day 23: Git Advanced
+Branches
+git branch
+git checkout
+git switch
+git merge
+Merge conflicts
+git stash
+git log
+Pull requests
+Day 24: Maven
+What is Maven?
+Maven architecture
+pom.xml
+Dependencies
+Plugins
+Maven lifecycle
+Clean
+Compile
+Test
+Package
+Install
+Day 25: Build Tools and IDE
+IntelliJ IDEA
+Debugging
+Breakpoints
+Watches
+Maven project structure
+Dependency management
+Environment variables
+Day 26: HTTP Fundamentals
+Client-server architecture
+HTTP
+HTTPS
+Request and response
+GET
+POST
+PUT
+PATCH
+DELETE
+HTTP headers
+Status codes
+JSON
+XML
+Day 27: Mini Project
+
+Build a Java JDBC-based Library Management System.
+
+Features:
+
+Add books
+Update books
+Delete books
+Search books
+Issue books
+Return books
+Store records in MySQL
+Day 28: Revision and Assessment
+Core Java revision
+JDBC revision
+SQL revision
+Git revision
+Maven revision
+
+Month 3 Deliverable: A working Java + JDBC + MySQL application uploaded to GitHub.
+
+PART 4: MONTH 4 – SPRING FRAMEWORK AND SPRING BOOT
+
+This is one of the most important months for becoming a Java backend developer.
+
+Week 1: Spring Framework Fundamentals
+Day 1: Introduction to Spring
+What is Spring?
+Why Spring?
+Spring architecture
+Spring modules
+Spring Core
+Spring MVC
+Spring JDBC
+Spring ORM
+Spring Security
+Spring Boot vs Spring Framework
+Day 2: Inversion of Control
+What is IoC?
+Dependency management
+Inversion of Control
+Dependency Injection
+Constructor injection
+Setter injection
+Field injection
+Advantages of constructor injection
+Day 3: Spring Beans
+What is a bean?
+Bean creation
+Bean lifecycle
+Bean scopes
+Singleton
+Prototype
+Request
+Session
+BeanFactory
+ApplicationContext
+Day 4: Spring Annotations
+@Component
+@Service
+@Repository
+@Controller
+@RestController
+@Autowired
+@Qualifier
+@Primary
+@Configuration
+@Bean
+@Value
+@PropertySource
+Day 5: Spring Configuration
+XML configuration
+Java-based configuration
+Annotation-based configuration
+Component scanning
+Application context
+Profiles
+Day 6: AOP Fundamentals
+Aspect-oriented programming
+Cross-cutting concerns
+Aspect
+Advice
+Pointcut
+Join point
+Before advice
+After advice
+Around advice
+Day 7: Spring Revision
+IoC
+DI
+Beans
+Annotations
+AOP
+Week 2: Spring Boot Fundamentals
+Day 8: Introduction to Spring Boot
+What is Spring Boot?
+Advantages
+Auto-configuration
+Starter dependencies
+Embedded servers
+Spring Initializr
+Project structure
+Day 9: Spring Boot Application
+@SpringBootApplication
+Main application class
+Application startup
+Embedded Tomcat
+application.properties
+application.yml
+Configuration management
+Day 10: REST API Fundamentals
+REST architecture
+REST principles
+Resources
+Endpoints
+JSON
+HTTP methods
+HTTP status codes
+Request and response
+Day 11: Creating REST APIs
+@RestController
+@RequestMapping
+@GetMapping
+@PostMapping
+@PutMapping
+@PatchMapping
+@DeleteMapping
+@PathVariable
+@RequestParam
+@RequestBody
+Day 12: API Response Handling
+ResponseEntity
+HTTP status codes
+Response structures
+DTO introduction
+Request DTO
+Response DTO
+JSON serialization
+Jackson basics
+Day 13: Layered Architecture
+Controller layer
+Service layer
+Repository layer
+Entity layer
+DTO layer
+Separation of concerns
+Dependency injection
+Clean code practices
+Day 14: REST API Mini Project
+
+Build a Student Management REST API.
+
+Features:
+
+Create student
+Get all students
+Get student by ID
+Update student
+Delete student
+Search students
+Week 3: Spring Boot + Database Integration
+Day 15: Spring Data JPA
+What is ORM?
+What is JPA?
+Hibernate
+Spring Data JPA
+Entity mapping
+@Entity
+@Table
+@Id
+@GeneratedValue
+@Column
+Day 16: JPA Relationships
+One-to-one
+One-to-many
+Many-to-one
+Many-to-many
+@OneToOne
+@OneToMany
+@ManyToOne
+@ManyToMany
+@JoinColumn
+@JoinTable
+Cascade types
+Fetch types
+Lazy loading
+Eager loading
+Day 17: Repository Layer
+JpaRepository
+CrudRepository
+PagingAndSortingRepository
+findById()
+findAll()
+save()
+deleteById()
+Derived query methods
+Custom queries
+@Query
+JPQL
+Native SQL
+Day 18: Database Integration
+Configure MySQL
+Configure PostgreSQL
+Datasource properties
+Database connectivity
+Hibernate dialect
+ddl-auto
+Database schema generation
+Connection pooling
+Day 19: Validation
+Bean Validation
+@Valid
+@NotNull
+@NotBlank
+@Size
+@Email
+@Min
+@Max
+Custom validators
+Validation errors
+Day 20: Exception Handling
+@ExceptionHandler
+@ControllerAdvice
+@RestControllerAdvice
+Custom exceptions
+Global exception handling
+Error response DTO
+HTTP error codes
+Day 21: Project Development
+
+Improve Student Management API with:
+
+MySQL
+Spring Data JPA
+Validation
+DTOs
+Exception handling
+Week 4: Advanced REST API Development
+Day 22: Pagination and Sorting
+Pageable
+Page
+PageRequest
+Sorting
+Dynamic sorting
+Pagination response
+Database pagination
+Day 23: API Documentation
+Swagger
+OpenAPI
+Springdoc
+API documentation
+API testing
+Postman
+Day 24: File Handling
+Multipart requests
+File upload
+File download
+MultipartFile
+File validation
+File storage basics
+Day 25: Logging
+Logging fundamentals
+SLF4J
+Logback
+Log levels
+INFO
+DEBUG
+WARN
+ERROR
+Logging exceptions
+Day 26: Spring Boot Testing
+JUnit 5
+Unit testing
+Integration testing
+Mockito
+@Mock
+@InjectMocks
+@SpringBootTest
+MockMvc
+Service testing
+Controller testing
+Day 27: API Testing
+Postman collections
+Environment variables
+API test cases
+Positive testing
+Negative testing
+Boundary testing
+Response validation
+Day 28: Spring Boot Assessment
+Create CRUD API independently
+Connect MySQL
+Add validation
+Add global exception handling
+Test all endpoints
+Upload project to GitHub
+
+Month 4 Deliverable: A complete production-style Student Management REST API using Spring Boot and MySQL.
+
+PART 5: MONTH 5 – FULL-STACK DEVELOPMENT
+
+Goal: Learn how frontend applications communicate with Java backend services.
+
+Week 1: HTML and CSS
+Day 1: HTML Fundamentals
+HTML introduction
+HTML document structure
+Tags and elements
+Headings
+Paragraphs
+Links
+Images
+Lists
+Tables
+Forms
+Input types
+Buttons
+Day 2: Semantic HTML
+Header
+Footer
+Nav
+Main
+Section
+Article
+Aside
+Div
+Span
+Accessibility basics
+HTML entities
+Day 3: CSS Fundamentals
+CSS introduction
+Inline CSS
+Internal CSS
+External CSS
+Selectors
+Colors
+Backgrounds
+Fonts
+Text styling
+Borders
+Margins
+Padding
+Day 4: CSS Layout
+Box model
+Display
+Position
+Static
+Relative
+Absolute
+Fixed
+Sticky
+Overflow
+Z-index
+Day 5: Flexbox
+Flex container
+Flex items
+Flex direction
+Justify content
+Align items
+Flex wrap
+Gap
+Responsive layouts
+Day 6: CSS Grid
+Grid container
+Grid rows
+Grid columns
+Grid gaps
+Grid areas
+Responsive grid
+Media queries
+Mobile-first design
+Day 7: HTML/CSS Project
+
+Build a responsive personal portfolio website.
+
+Week 2: JavaScript
+Day 8: JavaScript Fundamentals
+JavaScript introduction
+Variables
+var
+let
+const
+Data types
+Operators
+Type conversion
+Type coercion
+Day 9: JavaScript Control Flow
+if
+else
+switch
+for
+while
+do-while
+break
+continue
+Day 10: JavaScript Functions
+Function declaration
+Function expression
+Arrow functions
+Parameters
+Return
+Default parameters
+Callback functions
+Scope
+Closures basics
+Day 11: Arrays and Objects
+Array creation
+Array methods
+map()
+filter()
+reduce()
+find()
+forEach()
+Object creation
+Object properties
+Object methods
+Destructuring
+Spread operator
+Rest operator
+Day 12: DOM Manipulation
+DOM introduction
+Document object
+getElementById()
+querySelector()
+querySelectorAll()
+Creating elements
+Updating elements
+Removing elements
+Event listeners
+Event bubbling
+Form handling
+Day 13: Asynchronous JavaScript
+Synchronous vs asynchronous
+Callbacks
+Promises
+async
+await
+try/catch
+Fetch API
+JSON
+HTTP requests
+Error handling
+Day 14: JavaScript Project
+
+Build a To-Do List application with:
+
+Add task
+Edit task
+Delete task
+Mark complete
+Store tasks using localStorage
+Week 3: React Fundamentals
+Day 15: React Introduction
+What is React?
+Why React?
+React components
+Single-page applications
+Virtual DOM
+React project setup
+Vite
+JSX
+Day 16: Components and Props
+Functional components
+Component reuse
+Props
+Props destructuring
+Component composition
+Conditional rendering
+Lists
+Keys
+Day 17: React State
+useState
+State updates
+Event handling
+Controlled components
+Forms
+Form validation
+Lifting state up
+Day 18: React Hooks
+useEffect
+Effect dependencies
+Cleanup functions
+useRef
+useMemo basics
+useCallback basics
+Rules of Hooks
+Day 19: React Routing
+React Router
+BrowserRouter
+Routes
+Route
+Link
+useNavigate
+Dynamic routes
+Nested routes
+Protected routes basics
+Day 20: API Integration
+Fetch API
+Axios
+GET requests
+POST requests
+PUT requests
+DELETE requests
+Loading states
+Error states
+Backend integration
+Day 21: React Revision
+Components
+Props
+State
+Hooks
+Routing
+API calls
+Week 4: Full-Stack Integration
+Day 22: React + Spring Boot
+Frontend-backend architecture
+REST communication
+API integration
+JSON exchange
+HTTP methods
+Response handling
+Day 23: CORS
+Same-origin policy
+Cross-origin requests
+CORS errors
+@CrossOrigin
+Global CORS configuration
+Preflight requests
+Day 24: Authentication Flow Basics
+Login page
+Registration page
+User input validation
+Backend authentication endpoint
+Password handling
+Authentication responses
+Day 25: UI and Backend Integration
+Student list
+Student creation form
+Student edit form
+Delete confirmation
+Search functionality
+Pagination
+Day 26: Frontend Error Handling
+API errors
+Form errors
+Loading indicators
+Empty states
+Network errors
+User-friendly messages
+Day 27: Deployment Introduction
+Frontend build
+Backend JAR
+Environment configuration
+Production database
+Deployment basics
+Application configuration
+Day 28: Full-Stack Assessment
+
+Complete a React + Spring Boot + MySQL application.
+
+Month 5 Deliverable: A full-stack Student Management System with React frontend and Spring Boot backend.
+
+PART 6: MONTH 6 – ADVANCED BACKEND, SECURITY AND MAJOR PROJECT
+Week 1: Spring Security
+Day 1: Security Fundamentals
+Authentication
+Authorization
+Authentication vs authorization
+Security principles
+Spring Security architecture
+Security filters
+SecurityFilterChain
+Day 2: Password Security
+Password hashing
+BCrypt
+PasswordEncoder
+Secure password storage
+Password verification
+Never store plain-text passwords
+Day 3: Spring Security Configuration
+SecurityFilterChain
+AuthenticationManager
+UserDetails
+UserDetailsService
+AuthenticationProvider
+SecurityContext
+Role-based access
+Day 4: JWT Authentication
+What is JWT?
+JWT structure
+Header
+Payload
+Signature
+Token generation
+Token validation
+Access tokens
+Refresh tokens
+Token expiration
+Day 5: JWT Integration
+Login API
+Registration API
+Authentication filter
+Authorization header
+Bearer token
+Protected endpoints
+Role-based access
+Day 6: Authorization
+Role-based authorization
+@PreAuthorize
+@Secured
+Method-level security
+Admin role
+User role
+Endpoint protection
+Day 7: Security Project
+
+Add JWT authentication to the Student Management System.
+
+Week 2: Backend Advanced Concepts
+Day 8: Hibernate Internals
+Hibernate architecture
+Persistence context
+Entity lifecycle
+Transient state
+Persistent state
+Detached state
+Removed state
+Day 9: Hibernate Performance
+First-level cache
+Second-level cache
+Lazy loading
+Eager loading
+N+1 problem
+Fetch joins
+Batch fetching
+Day 10: Transactions in Spring
+@Transactional
+Transaction propagation
+REQUIRED
+REQUIRES_NEW
+SUPPORTS
+Transaction isolation
+Rollback rules
+Read-only transactions
+Day 11: Advanced API Design
+REST API best practices
+API versioning
+Request validation
+Consistent response structures
+Idempotency
+Rate limiting concepts
+API pagination
+Day 12: Caching
+What is caching?
+Cache benefits
+Cache eviction
+Cache invalidation
+Spring Cache
+@EnableCaching
+@Cacheable
+@CachePut
+@CacheEvict
+Redis introduction
+Day 13: Redis Fundamentals
+Redis architecture
+Key-value storage
+Redis data types
+Strings
+Lists
+Sets
+Hashes
+Redis with Spring Boot
+Cache integration
+Day 14: Weekly Assessment
+Implement JWT
+Add authorization
+Implement caching
+Test transaction handling
+Week 3: Microservices and Messaging Fundamentals
+Day 15: Microservices Introduction
+Monolithic architecture
+Microservices architecture
+Advantages
+Disadvantages
+Service boundaries
+Service independence
+Distributed systems basics
+Day 16: Microservices Communication
+Synchronous communication
+Asynchronous communication
+REST communication
+Service-to-service calls
+WebClient
+OpenFeign concepts
+Day 17: Service Discovery
+Service registration
+Service discovery
+Eureka
+API Gateway
+Gateway routing
+Load balancing concepts
+Day 18: Distributed Systems
+Distributed transactions
+Eventual consistency
+Fault tolerance
+Retry mechanisms
+Circuit breaker
+Resilience4j
+Timeouts
+Day 19: Messaging
+Message queues
+Event-driven architecture
+Apache Kafka introduction
+Producer
+Consumer
+Topic
+Partition
+Offset
+Day 20: Docker Fundamentals
+What is Docker?
+Containers
+Images
+Dockerfile
+Docker commands
+Container lifecycle
+Ports
+Volumes
+Environment variables
+Day 21: Docker with Spring Boot
+Package Spring Boot application
+Create Dockerfile
+Build Docker image
+Run container
+Connect application to MySQL
+Docker Compose basics
+Week 4: Major Backend Project
+Days 22–28: Build an E-Commerce Backend
+
+Project: E-Commerce Management System.
+
+Modules:
+
+User Management
+Registration
+Login
+User profile
+Update profile
+Delete account
+Authentication
+JWT
+Password hashing
+Role-based authorization
+Admin and customer roles
+Product Management
+Add product
+Update product
+Delete product
+Product listing
+Product details
+Search products
+Filter products
+Pagination
+Category Management
+Add category
+Update category
+Delete category
+Category-based products
+Cart Management
+Add to cart
+Remove from cart
+Update quantity
+View cart
+Calculate total
+Order Management
+Create order
+View orders
+Update order status
+Order history
+Database
+MySQL
+JPA relationships
+Entity design
+Transaction management
+Additional Features
+Validation
+Exception handling
+Logging
+Swagger
+Pagination
+Unit testing
+Docker basics
+
+Month 6 Deliverable: A well-structured, secured E-Commerce Backend using Java, Spring Boot, Spring Security, JWT and MySQL.
+
+PART 7: MONTH 7 – ARTIFICIAL INTELLIGENCE AND AI INTEGRATION
+
+Goal: Become a Java developer capable of integrating AI capabilities into real-world applications.
+
+Do not skip Java, DSA or backend fundamentals to learn AI.
+
+Week 1: AI and Generative AI Fundamentals
+Day 1: Introduction to AI
+What is Artificial Intelligence?
+What is Machine Learning?
+What is Deep Learning?
+What is Generative AI?
+AI vs ML vs DL
+Real-world AI applications
+Day 2: Large Language Models
+What is an LLM?
+How LLMs work at a high level
+Tokens
+Context window
+Training vs inference
+Parameters
+Model limitations
+Hallucinations
+Day 3: Generative AI
+Text generation
+Image generation
+Code generation
+Summarization
+Classification
+Question answering
+Translation
+Day 4: Prompt Engineering
+What is a prompt?
+System prompts
+User prompts
+Context
+Instructions
+Few-shot prompting
+Zero-shot prompting
+Chain-of-thought concepts
+Structured output
+Prompt templates
+Day 5: AI APIs
+What is an API?
+AI model APIs
+API keys
+Authentication
+Request structure
+Response structure
+JSON responses
+Token usage
+Rate limits
+Day 6: AI API Integration
+Calling an AI API
+Sending prompts
+Receiving responses
+Parsing JSON
+Handling API errors
+Timeouts
+Retry logic
+Secure API key management
+Day 7: AI Fundamentals Assessment
+Explain LLMs
+Explain tokens
+Write 10 prompts
+Integrate one AI API
+Week 2: Spring AI and Java AI Integration
+Day 8: Introduction to Spring AI
+What is Spring AI?
+Spring AI architecture
+Model providers
+Chat models
+Embedding models
+Vector stores
+Prompt abstraction
+Day 9: Chat Model Integration
+Configure Spring AI
+Model configuration
+ChatClient
+Prompt creation
+Chat responses
+Conversation handling
+Error handling
+Day 10: Conversation Memory
+Stateless conversations
+Stateful conversations
+Chat history
+Conversation IDs
+Memory management
+Message history
+Context management
+Day 11: Structured AI Output
+JSON output
+Structured responses
+Entity mapping
+Output conversion
+Validation
+Handling malformed responses
+Day 12: Embeddings
+What are embeddings?
+Vector representation
+Semantic similarity
+Embedding models
+Vector dimensions
+Cosine similarity
+Similarity search
+Day 13: Vector Databases
+Vector database introduction
+Vector storage
+Similarity search
+Metadata
+Pinecone concepts
+Chroma concepts
+PostgreSQL with pgvector
+Vector retrieval
+Day 14: Spring AI Assessment
+
+Build a basic AI chatbot using Spring Boot and an AI model API.
+
+Week 3: Retrieval-Augmented Generation (RAG)
+Day 15: RAG Fundamentals
+What is RAG?
+Why RAG?
+RAG architecture
+LLM knowledge limitations
+External knowledge
+Retrieval
+Generation
+Day 16: Document Processing
+PDF processing
+Text extraction
+Document loaders
+Text cleaning
+Chunking
+Chunk size
+Chunk overlap
+Metadata extraction
+Day 17: Embedding Pipeline
+Document chunking
+Generating embeddings
+Embedding storage
+Vector database
+Metadata filtering
+Indexing
+Day 18: Retrieval
+Similarity search
+Top-K retrieval
+Similarity thresholds
+Metadata filtering
+Hybrid search basics
+Re-ranking concepts
+Day 19: RAG Generation
+User query
+Query embedding
+Document retrieval
+Context construction
+Prompt templates
+LLM generation
+Source references
+Grounded answers
+Day 20: RAG Optimization
+Chunk-size tuning
+Retrieval quality
+Hallucination reduction
+Context window management
+Evaluation datasets
+Retrieval evaluation
+Answer evaluation
+Day 21: RAG Assessment
+
+Build a PDF Question Answering application.
+
+Week 4: AI Application Development
+Day 22: AI Agents Fundamentals
+What is an AI agent?
+Agent architecture
+Tools
+Planning
+Memory
+Execution
+Tool calling
+Agent limitations
+Day 23: Function and Tool Calling
+Tool definitions
+Function schemas
+Structured arguments
+Tool execution
+Response handling
+Error handling
+Permission boundaries
+Day 24: AI Application Security
+Prompt injection
+Sensitive data protection
+API key security
+Input validation
+Output validation
+Access control
+Rate limiting
+Cost controls
+Day 25: AI Evaluation
+Response accuracy
+Relevance
+Groundedness
+Hallucination evaluation
+Latency
+Token consumption
+Cost per request
+Test cases
+Day 26: AI Deployment
+AI application architecture
+Environment variables
+API key management
+Deployment configuration
+Logging
+Monitoring
+API usage tracking
+Day 27: AI Project Development
+
+Build an AI-powered Resume Analyzer.
+
+Features:
+
+Upload resume
+Extract resume text
+Analyze skills
+Identify missing skills
+Generate improvement suggestions
+Match resume against job description
+Generate interview questions
+Display results through React frontend
+Day 28: AI Revision
+LLM fundamentals
+Prompt engineering
+Spring AI
+Embeddings
+Vector databases
+RAG
+AI security
+AI project demonstration
+
+Month 7 Deliverable: An AI-powered Resume Analyzer using React, Spring Boot, Spring AI and an LLM API.
+
+PART 8: MONTH 8 – INTERVIEW PREPARATION AND JOB READINESS
+
+This month focuses on converting your technical knowledge into job opportunities.
+
+Week 1: Core Java Interview Preparation
+Day 1: Java Fundamentals Interview
+JDK vs JRE vs JVM
+Why Java is platform independent
+Primitive vs non-primitive types
+== vs equals()
+String pool
+String immutability
+final keyword
+static keyword
+this vs super
+Day 2: OOP Interview
+Four pillars of OOP
+Encapsulation
+Inheritance
+Polymorphism
+Abstraction
+Overloading vs overriding
+Abstract class vs interface
+Composition vs inheritance
+Association vs aggregation
+Day 3: Collections Interview
+ArrayList vs LinkedList
+HashMap internal working
+HashSet internal working
+HashMap vs Hashtable
+HashMap vs ConcurrentHashMap
+Comparable vs Comparator
+Fail-fast vs fail-safe
+equals() and hashCode()
+Day 4: Exception and Multithreading Interview
+Checked vs unchecked exceptions
+throw vs throws
+try-catch-finally
+Custom exceptions
+Thread lifecycle
+Synchronization
+Deadlock
+Runnable vs Thread
+ExecutorService
+Day 5: Java 8 Interview
+Lambda expressions
+Functional interfaces
+Stream API
+map vs flatMap
+filter
+reduce
+Optional
+Method references
+Predicate
+Consumer
+Supplier
+Day 6: Advanced Java Interview
+JDBC
+PreparedStatement
+Transactions
+Serialization
+JVM memory
+Garbage collection
+Heap vs stack
+Class loading
+Day 7: Mock Interview
+40 Java interview questions
+Explain concepts aloud
+Write 5 Java programs
+Revise weak topics
+Week 2: DSA and SQL Interview Preparation
+Day 8: Array Coding Questions
+Two Sum
+Best time to buy and sell stock
+Maximum subarray
+Move zeroes
+Rotate array
+Missing number
+Majority element
+Day 9: String Coding Questions
+Reverse string
+Valid palindrome
+Anagram
+First non-repeating character
+Longest substring without repetition
+Longest common prefix
+Day 10: Linked List and Stack
+Reverse linked list
+Detect cycle
+Find middle node
+Merge sorted lists
+Valid parentheses
+Next greater element
+Day 11: Trees and Searching
+Binary tree traversal
+Maximum depth
+Validate BST
+Binary search
+Search in rotated array
+Lowest common ancestor
+Day 12: SQL Interview
+Joins
+Subqueries
+Group By
+Having
+Window functions
+Primary key
+Foreign key
+Normalization
+Indexes
+ACID properties
+Day 13: Advanced SQL Problems
+Second-highest salary
+Nth-highest salary
+Duplicate records
+Department-wise maximum salary
+Employees earning more than managers
+Top three salaries per department
+Consecutive records
+Ranking queries
+Day 14: Coding Assessment
+2 easy problems
+2 medium problems
+10 SQL questions
+Explain time complexity
+Week 3: Spring Boot and Project Interviews
+Day 15: Spring Fundamentals
+Spring Framework
+IoC
+DI
+Bean lifecycle
+Bean scopes
+ApplicationContext
+Annotations
+AOP
+Day 16: Spring Boot
+Spring Boot architecture
+Auto-configuration
+Starter dependencies
+Embedded server
+application.properties
+Profiles
+Spring Boot lifecycle
+Day 17: REST API Interview
+REST principles
+HTTP methods
+HTTP status codes
+GET vs POST
+PUT vs PATCH
+RequestBody
+PathVariable
+RequestParam
+ResponseEntity
+API versioning
+Day 18: Spring Data JPA
+JPA vs Hibernate
+JpaRepository
+Entity lifecycle
+Relationships
+Lazy vs eager
+Cascade types
+N+1 problem
+Transactions
+Day 19: Spring Security
+Authentication
+Authorization
+JWT
+BCrypt
+SecurityFilterChain
+UserDetailsService
+Roles and permissions
+Access and refresh tokens
+Day 20: Testing and Deployment
+JUnit
+Mockito
+MockMvc
+Integration testing
+Maven
+Git
+Docker
+Deployment
+Logging
+Day 21: Project Interview
+
+Prepare explanations for:
+
+Project architecture
+Problem statement
+Technologies used
+Database schema
+API design
+Authentication
+Exception handling
+Challenges faced
+Technical decisions
+Future improvements
+Week 4: Resume, Placement and Job Applications
+Day 22: Resume Preparation
+Create a one-page resume
+Professional summary
+Technical skills
+Projects
+Education
+Internship or training experience
+GitHub link
+LinkedIn link
+Relevant keywords
+ATS-friendly formatting
+Day 23: GitHub Portfolio
+Clean repository structure
+Meaningful commit history
+README files
+Project screenshots
+API documentation
+Setup instructions
+Technologies used
+Demo links
+Day 24: LinkedIn Optimization
+Professional headline
+About section
+Technical skills
+Project descriptions
+GitHub profile
+Professional networking
+Recruiter visibility
+Day 25: HR Interview Preparation
+Tell me about yourself
+Why Java?
+Why should we hire you?
+What are your strengths?
+What are your weaknesses?
+Explain your projects
+Why do you want this company?
+Career goals
+Handling challenges
+Salary expectations
+Day 26: Technical Mock Interview
+Core Java
+OOP
+Collections
+DSA
+SQL
+Spring Boot
+REST APIs
+Project discussion
+Day 27: Online Assessment Preparation
+Coding tests
+MCQs
+Java output questions
+SQL assessments
+Debugging
+Logical reasoning
+Time management
+Day 28: Final Job Preparation
+Final resume review
+GitHub review
+LinkedIn review
+Mock interview
+Apply to suitable positions
+Track applications
+Revise weak areas
+
+Month 8 Deliverable: A job-ready portfolio, professional resume, GitHub projects, interview preparation and an active job application strategy.
+
+SECTION 9: DAILY STUDY TIMETABLE
+
+Your target is 1–2 hours every day.
+
+1-Hour Daily Schedule
+Activity	Time
+Learn a new topic	25 minutes
+Coding practice	20 minutes
+Revision	10 minutes
+Notes	5 minutes
+Total	60 minutes
+2-Hour Daily Schedule
+Activity	Time
+Learn concepts	40 minutes
+Hands-on coding	40 minutes
+DSA practice	20 minutes
+Revision	10 minutes
+Notes and GitHub	10 minutes
+Total	120 minutes
+
+Rule: Never spend the entire study session watching tutorials. Write code every day.
+
+SECTION 10: DSA PRACTICE TARGET
+
+Suggested total target: 180–220 carefully selected problems.
+
+Topic	Target Problems
+Arrays	25
+Strings	20
+Searching	10
+Sorting	10
+Hashing	15
+Two Pointers	10
+Sliding Window	10
+Linked Lists	15
+Stack	10
+Queue	10
+Binary Trees	15
+BST	8
+Recursion	10
+Backtracking	5
+Dynamic Programming	12
+Graphs	10
+Total	195
+
+Recommended platforms:
+
+LeetCode
+HackerRank
+GeeksforGeeks
+CodeChef
+
+Practice in Java rather than switching between programming languages.
+
+SECTION 11: PROJECTS TO BUILD
+
+Complete these projects progressively.
+
+Project 1: Employee Management System
+
+Month: 1
+
+Technologies:
+
+Java
+OOP
+Collections
+Exception Handling
+
+Features:
+
+Add employee
+Update employee
+Delete employee
+Search employee
+Display employees
+Project 2: Library Management System
+
+Month: 3
+
+Technologies:
+
+Java
+JDBC
+MySQL
+
+Features:
+
+Book management
+Student management
+Issue books
+Return books
+Database persistence
+Project 3: Student Management System
+
+Month: 4–5
+
+Technologies:
+
+Java
+Spring Boot
+Spring Data JPA
+MySQL
+React
+
+Features:
+
+CRUD operations
+Search
+Pagination
+Validation
+Exception handling
+Frontend integration
+Project 4: E-Commerce Management System
+
+Month: 6
+
+Technologies:
+
+Java
+Spring Boot
+Spring Security
+JWT
+Hibernate
+MySQL
+Redis
+Docker
+
+Features:
+
+Authentication
+Product management
+Cart
+Orders
+Role-based access
+Database relationships
+Project 5: AI Resume Analyzer
+
+Month: 7
+
+Technologies:
+
+Java
+Spring Boot
+Spring AI
+React
+LLM API
+Document processing
+
+Features:
+
+Resume upload
+Resume parsing
+Skill extraction
+Job description matching
+Missing skill identification
+Interview question generation
+AI-generated suggestions
+
+Important: Build three polished projects rather than five incomplete projects. Prioritize the Student Management System, E-Commerce System and AI Resume Analyzer.
+
+SECTION 12: RECOMMENDED LEARNING RESOURCES
+Java
+Official Java Documentation: https://docs.oracle.com/en/java/
+Java tutorials: https://dev.java/learn/
+Telusko YouTube
+Java Brains YouTube
+DSA
+LeetCode: https://leetcode.com/
+GeeksforGeeks: https://www.geeksforgeeks.org/
+NeetCode: https://neetcode.io/
+HackerRank: https://www.hackerrank.com/
+SQL
+SQLBolt: https://sqlbolt.com/
+W3Schools SQL: https://www.w3schools.com/sql/
+PostgreSQL Documentation: https://www.postgresql.org/docs/
+Spring Boot
+Spring Documentation: https://spring.io/projects/spring-boot
+Spring Guides: https://spring.io/guides
+Baeldung: https://www.baeldung.com/
+Frontend
+HTML: https://developer.mozilla.org/
+JavaScript: https://javascript.info/
+React: https://react.dev/learn
+AI
+Spring AI: https://spring.io/projects/spring-ai
+Hugging Face: https://huggingface.co/learn
+OpenAI API Documentation: https://platform.openai.com/docs/
+Git and Deployment
+Git: https://git-scm.com/doc
+GitHub: https://docs.github.com/
+Docker: https://docs.docker.com/
+SECTION 13: FINAL SKILL CHECKLIST
+
+Before applying for Java developer roles, make sure you can independently do the following.
+
+Core Java
+Explain all four OOP pillars.
+Write Java programs independently.
+Use Collections.
+Handle exceptions.
+Understand multithreading.
+Use Java 8 Stream API.
+Explain JVM memory.
+DSA
+Solve array problems.
+Solve string problems.
+Implement searching and sorting.
+Understand linked lists.
+Use stacks and queues.
+Solve basic tree problems.
+Understand recursion and DP.
+Analyze time and space complexity.
+SQL
+Write complex SELECT queries.
+Use all major JOIN types.
+Understand subqueries.
+Use GROUP BY and HAVING.
+Understand normalization.
+Understand indexes.
+Explain ACID properties.
+Spring Boot
+Build REST APIs independently.
+Use dependency injection.
+Integrate MySQL.
+Use Spring Data JPA.
+Implement validation.
+Handle exceptions globally.
+Implement JWT authentication.
+Write unit tests.
+Document APIs using Swagger.
+Full Stack
+Understand HTML and CSS.
+Write JavaScript.
+Build React components.
+Use React Hooks.
+Integrate APIs.
+Connect frontend to backend.
+AI
+Understand LLM fundamentals.
+Write effective prompts.
+Integrate an AI API.
+Understand embeddings.
+Understand vector databases.
+Build a basic RAG application.
+Develop an AI-powered application.
+Professional Skills
+Use Git and GitHub.
+Understand Maven.
+Understand Docker basics.
+Create an ATS-friendly resume.
+Maintain a professional GitHub portfolio.
+Explain projects confidently.
+Complete technical mock interviews.
+SECTION 14: FINAL 8-MONTH EXPECTED OUTCOME
+
+By the end of eight months, your target skill profile should be:
+
+Skill	Expected Level
+Core Java	Strong
+OOP	Strong
+DSA	Beginner to Intermediate
+SQL	Intermediate
+JDBC	Intermediate
+Spring Boot	Intermediate
+REST APIs	Intermediate
+Hibernate/JPA	Intermediate
+Spring Security	Working knowledge
+React	Beginner to Intermediate
+Git/GitHub	Working knowledge
+Docker	Basic
+AI Integration	Working knowledge
+RAG	Basic working knowledge
+Projects	3 polished projects
+FINAL CAREER TARGET
+
+Target positions:
+
+Junior Java Developer
+Associate Software Engineer
+Java Backend Developer
+Spring Boot Developer
+Junior Full-Stack Developer
+AI Application Developer
+
+Target salary: 6–8 LPA.
+
+The salary target is an aspiration, not a guaranteed outcome. It will depend on interview performance, project quality, company requirements, location and hiring conditions.
+
+MOST IMPORTANT RULES
+Code every day.
+Learn concepts before memorizing interview answers.
+Solve DSA problems consistently.
+Build projects independently.
+Upload projects to GitHub.
+Revise previous topics every week.
+Do not jump directly into advanced AI before learning backend development.
+Practice explaining your code aloud.
+Start applying when your core Java, SQL and Spring Boot skills are interview-ready; do not wait until every advanced topic is complete.
+Stay consistent for all eight months.
+
+YOUR FINAL GOAL: Become a confident Java Full-Stack Developer with Spring Boot backend and practical AI integration skills, ready to compete for 6–8 LPA entry-level opportunities.
